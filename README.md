@@ -18,7 +18,7 @@ The main goal of this project is to learn how **Context Switching** and **Proces
    gcc main.c -o os_sim
    ./os_sim
     
-🧠 What I Learned
+## 🧠 What I Learned
 How the CPU switches between tasks using registers.
 
 Managing stack memory for different processes.
